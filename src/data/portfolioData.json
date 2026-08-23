@@ -1,0 +1,445 @@
+{
+  "profile": {
+    "name": "Amit Lokhande",
+    "title": "Senior Software Engineer & Full-Stack Developer",
+    "badge": "Available for Freelance Projects",
+    "yearsOfExperience": "4+ Years",
+    "bio": "Senior Software Engineer with 4+ years of professional experience building modern web applications using .NET, React, Angular, TypeScript, JavaScript, REST APIs, PostgreSQL and SQL. I specialize in creating responsive business websites, professional portfolios, web applications and scalable backend solutions for businesses, startups and individuals.",
+    "shortBio": "Building modern business websites, portfolios and web applications with .NET, React, Angular and TypeScript.",
+    "location": "Navi Mumbai, India",
+    "availableForHire": true,
+    "contactEmail": "amitlokhande909@gmail.com",
+    "whatsappNumber": "+919987753904",
+    "whatsappUrl": "https://wa.me/919987753904?text=Hi%20Amit%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project.",
+    "resumeUrl": "#contact"
+  },
+
+  "stats": [
+    {
+      "value": "4+ Years",
+      "label": "Professional Experience",
+      "description": "Building and maintaining production web applications"
+    },
+    {
+      "value": "3",
+      "label": "Companies",
+      "description": "Experience across enterprise software development teams"
+    },
+    {
+      "value": "Full Stack",
+      "label": "Development",
+      "description": "Frontend, backend, APIs and database development"
+    },
+    {
+      "value": "Available",
+      "label": "For Freelance",
+      "description": "Business websites, portfolios and custom web applications"
+    }
+  ],
+
+  "socialLinks": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/lokhandecoder",
+      "label": "github.com/lokhandecoder",
+      "iconName": "github"
+    },
+    {
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com",
+      "label": "LinkedIn",
+      "iconName": "linkedin"
+    },
+    {
+      "platform": "WhatsApp",
+      "url": "https://wa.me/919987753904?text=Hi%20Amit%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project.",
+      "label": "Chat on WhatsApp",
+      "iconName": "whatsapp"
+    },
+    {
+      "platform": "Email",
+      "url": "mailto:amitlokhande909@gmail.com",
+      "label": "amitlokhande909@gmail.com",
+      "iconName": "mail"
+    }
+  ],
+
+  "skills": [
+    {
+      "category": "Frontend Development",
+      "skills": [
+        {
+          "name": "React.js",
+          "level": "Advanced",
+          "years": 3,
+          "highlight": true
+        },
+        {
+          "name": "Angular",
+          "level": "Intermediate",
+          "years": 1,
+          "highlight": true
+        },
+        {
+          "name": "TypeScript",
+          "level": "Advanced",
+          "years": 3,
+          "highlight": true
+        },
+        {
+          "name": "JavaScript",
+          "level": "Advanced",
+          "years": 4,
+          "highlight": true
+        },
+        {
+          "name": "HTML5 & CSS3",
+          "level": "Advanced",
+          "years": 4
+        },
+        {
+          "name": "Responsive Web Design",
+          "level": "Advanced",
+          "years": 4,
+          "highlight": true
+        },
+        {
+          "name": "Material UI",
+          "level": "Advanced",
+          "years": 2
+        }
+      ]
+    },
+
+    {
+      "category": "Backend Development",
+      "skills": [
+        {
+          "name": ".NET / ASP.NET Core / C#",
+          "level": "Advanced",
+          "years": 4,
+          "highlight": true
+        },
+        {
+          "name": ".NET Web API",
+          "level": "Advanced",
+          "years": 4,
+          "highlight": true
+        },
+        {
+          "name": "REST APIs",
+          "level": "Advanced",
+          "years": 4,
+          "highlight": true
+        },
+        {
+          "name": "Microservices",
+          "level": "Intermediate",
+          "years": 2,
+          "highlight": true
+        },
+        {
+          "name": "GraphQL",
+          "level": "Intermediate",
+          "years": 2
+        },
+        {
+          "name": "Entity Framework Core",
+          "level": "Advanced",
+          "years": 3
+        }
+      ]
+    },
+
+    {
+      "category": "Database & Tools",
+      "skills": [
+        {
+          "name": "PostgreSQL",
+          "level": "Intermediate",
+          "years": 2,
+          "highlight": true
+        },
+        {
+          "name": "Microsoft SQL Server",
+          "level": "Intermediate",
+          "years": 2,
+          "highlight": true
+        },
+        {
+          "name": "SQL",
+          "level": "Advanced",
+          "years": 3
+        },
+        {
+          "name": "Git & GitHub",
+          "level": "Advanced",
+          "years": 4,
+          "highlight": true
+        },
+        {
+          "name": "Docker",
+          "level": "Intermediate",
+          "years": 2
+        },
+        {
+          "name": "Postman",
+          "level": "Advanced",
+          "years": 4
+        }
+      ]
+    }
+  ],
+
+  "services": [
+    {
+      "id": "service-business-websites",
+      "title": "Business Website Development",
+      "subtitle": "Modern websites for businesses and startups",
+      "description": "Designing and developing professional, responsive and modern websites that help businesses establish a strong online presence.",
+      "deliverables": [
+        "Responsive Website",
+        "Modern UI",
+        "Mobile-Friendly Design",
+        "Contact & Inquiry Forms",
+        "SEO-Friendly Structure",
+        "Deployment Support"
+      ],
+      "icon": "globe"
+    },
+
+    {
+      "id": "service-portfolio-websites",
+      "title": "Portfolio Website Development",
+      "subtitle": "Professional websites for individuals and creators",
+      "description": "Creating clean and engaging portfolio websites for developers, designers, photographers, freelancers, professionals and personal brands.",
+      "deliverables": [
+        "Personal Portfolio",
+        "Project Showcase",
+        "About & Skills Sections",
+        "Contact Section",
+        "Responsive Design",
+        "Deployment Support"
+      ],
+      "icon": "user"
+    },
+
+    {
+      "id": "service-web-applications",
+      "title": "Custom Web Application Development",
+      "subtitle": "Scalable applications built around your requirements",
+      "description": "Building custom web applications using React, Angular and .NET with clean architecture, API integration and database connectivity.",
+      "deliverables": [
+        "React / Angular Frontend",
+        ".NET Web API",
+        "REST API Integration",
+        "Database Integration",
+        "Authentication",
+        "Production-Ready Code"
+      ],
+      "icon": "code"
+    },
+
+    {
+      "id": "service-website-redesign",
+      "title": "Website Redesign & Modernization",
+      "subtitle": "Transform an outdated website into a modern experience",
+      "description": "Modernizing existing websites with improved layouts, responsive design, better user experience and cleaner frontend implementation.",
+      "deliverables": [
+        "UI Modernization",
+        "Responsive Design",
+        "Frontend Improvements",
+        "Performance Improvements",
+        "Mobile Optimization",
+        "Clean Codebase"
+      ],
+      "icon": "layout"
+    },
+
+    {
+      "id": "service-api-development",
+      "title": "API & Backend Development",
+      "subtitle": ".NET APIs for web and business applications",
+      "description": "Developing secure and maintainable REST APIs using .NET and ASP.NET Core with database integration and business logic.",
+      "deliverables": [
+        ".NET Web API",
+        "REST API Development",
+        "Database Integration",
+        "Authentication & Authorization",
+        "API Documentation",
+        "Third-Party API Integration"
+      ],
+      "icon": "server"
+    }
+  ],
+
+  "projects": [
+    {
+      "id": "proj-2",
+      "title": "Banking Application",
+      "tagline": "Scalable banking backend built with .NET and microservices",
+      "description": "A backend-focused banking application designed using modern .NET architecture principles, with separate services, JWT authentication, PostgreSQL and RESTful APIs. The project demonstrates scalable service design, dependency injection, clean separation of concerns and secure API communication.",
+      "liveUrl": "https://github.com/lokhandecoder/Bank",
+      "repoUrl": "https://github.com/lokhandecoder/Bank",
+      "isGitHubPages": false,
+      "category": "Backend",
+      "featured": true,
+      "tags": [
+        ".NET 10",
+        "C#",
+        "Microservices",
+        "REST API",
+        "PostgreSQL",
+        "JWT Authentication",
+        "Entity Framework Core",
+        "Dependency Injection",
+        "API Gateway"
+      ],
+      "metrics": "Microservices Architecture",
+      "status": "Development",
+      "year": "2026"
+    },
+    {
+      "id": "proj-5",
+      "title": "HRMS Frontend",
+      "tagline": "Modern employee management interface built with React and TypeScript",
+      "description": "A modern Human Resource Management System frontend designed to manage employees, departments, designations, leave management, reporting relationships and other HR operations through a clean and responsive user interface.",
+      "liveUrl": "https://github.com/lokhandecoder/HRSMFrontEnd",
+      "repoUrl": "https://github.com/lokhandecoder/HRSMFrontEnd",
+      "isGitHubPages": false,
+      "category": "Frontend",
+      "featured": true,
+      "tags": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "REST API",
+        "Material UI",
+        "Responsive Design",
+        "HRMS"
+      ],
+      "metrics": "Employee & Leave Management",
+      "status": "Development",
+      "year": "2023"
+    },
+    {
+      "id": "proj-6",
+      "title": "Membership Management Frontend",
+      "tagline": "Modern membership management platform for streamlined member operations",
+      "description": "A responsive frontend application designed to manage memberships, member profiles, plans, subscriptions, status tracking and related membership operations through a clean and intuitive interface.",
+      "liveUrl": "https://github.com/lokhandecoder/MembershipManagementWeb",
+      "repoUrl": "https://github.com/lokhandecoder/MembershipManagementWeb",
+      "isGitHubPages": false,
+      "category": "Frontend",
+      "featured": true,
+      "tags": [
+        "React",
+        "TypeScript",
+        "Angular",
+        "REST API",
+        "Material UI",
+        "Responsive Design",
+        "Membership Management"
+      ],
+      "metrics": "Member & Subscription Management",
+      "status": "Development",
+      "year": "2023"
+    },
+    {
+      "id": "proj-3",
+      "title": "Client-Side CRUD Manager",
+      "tagline": "Interactive CRUD application with local data persistence",
+      "description": "A frontend CRUD application that allows users to create, view, update and delete records directly from the browser. Data is persisted using localStorage, demonstrating client-side state management, JSON data handling, form validation and responsive UI interactions.",
+      "liveUrl": "https://lokhandecoder.github.io/CRUDwithjson/",
+      "repoUrl": "https://github.com/lokhandecoder/CRUDwithjson",
+      "isGitHubPages": false,
+      "category": "Frontend",
+      "featured": false,
+      "tags": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "CRUD",
+        "JSON",
+        "LocalStorage",
+        "State Management",
+        "Responsive UI"
+      ],
+      "metrics": "Client-Side CRUD",
+      "status": "Completed",
+      "year": "2023"
+    }
+  ],
+
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "GEP",
+      "period": "July 2026 - Present",
+      "type": "Full-Time",
+      "description": "Working as a Senior Software Engineer specializing in .NET and Angular development for enterprise applications.",
+      "highlights": [
+        "Developing and maintaining enterprise web applications using .NET and Angular.",
+        "Working with C#, ASP.NET Core, Angular, TypeScript and REST APIs.",
+        "Collaborating with cross-functional teams to implement business requirements.",
+        "Troubleshooting issues and contributing to maintainable and scalable software solutions."
+      ],
+      "technologies": [
+        ".NET",
+        "C#",
+        "ASP.NET Core",
+        "Angular",
+        "TypeScript",
+        "REST APIs"
+      ]
+    },
+
+    {
+      "role": "Software Engineer / Full Stack Developer",
+      "company": "Wonderbiz Technologies Pvt. Ltd.",
+      "period": "June 2023 - July 2026",
+      "type": "Full-Time",
+      "description": "Worked as a Full Stack Developer developing and maintaining enterprise web applications using React, TypeScript, .NET Web API and related technologies.",
+      "highlights": [
+        "Developed responsive user interfaces using React, TypeScript and JavaScript.",
+        "Built and integrated .NET Web APIs and RESTful services.",
+        "Worked with microservices and backend service integration.",
+        "Worked with PostgreSQL and SQL databases.",
+        "Collaborated with development teams to implement features and resolve technical issues."
+      ],
+      "technologies": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        ".NET Web API",
+        "C#",
+        "Microservices",
+        "PostgreSQL",
+        "SQL"
+      ]
+    },
+
+    {
+      "role": "Associate Software Engineer",
+      "company": "Researchwire Knowledge Solutions Pvt. Ltd.",
+      "period": "July 2022 - June 2023",
+      "type": "Full-Time",
+      "description": "Worked as an Associate Software Engineer developing and maintaining software applications while gaining professional experience in frontend, backend, API integration and database development.",
+      "highlights": [
+        "Developed and maintained application features based on business requirements.",
+        "Worked on frontend and backend development tasks.",
+        "Integrated APIs and worked with application data and databases.",
+        "Debugged application issues and contributed to reliable software solutions.",
+        "Collaborated with team members throughout the development lifecycle."
+      ],
+      "technologies": [
+        ".NET",
+        "C#",
+        "JavaScript",
+        "REST APIs",
+        "SQL",
+        "Git"
+      ]
+    }
+  ]
+}

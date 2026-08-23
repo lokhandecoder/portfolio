@@ -1,0 +1,6 @@
+{
+  "name": "Developer Portfolio",
+  "description": "Clean, modern developer portfolio driven by a single JSON configuration file, ready to deploy anywhere.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
